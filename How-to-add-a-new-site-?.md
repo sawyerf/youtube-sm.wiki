@@ -5,7 +5,6 @@ To add a new site you just need to append a class in the folder analyzer and to 
 *(All the function are required but if you can't or don't want write some function, define the function with the parameters and pass or return None)*
 ``` python
 class Platform_Analyzer(Thread):
-	"""It's a group of fonctions to recover the videos informations"""
 	def __init__(self, url_id='', min_date=0, mode='', method='0', file=None, prog=None):
 		###################### 
 		# The basic variable #
