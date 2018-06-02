@@ -58,10 +58,9 @@ class Platform_Analyzer(Thread):
 		This function print the views and the ratio of like of a video"""
 ```
 2. Return you class in the function return_Analyzer() :
-```
+```python
 from .youtube import Youtube_Analyzer
 from .platform import Platform_Analyzer # Import your class
-
 def return_Analyzer(site):
 	if site == '[youtube]':
 		return Youtube_Analyzer
