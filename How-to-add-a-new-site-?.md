@@ -68,3 +68,5 @@ def return_Analyzer(site):
 	elif site == '[name_of_the_platform]': # And return your class
 		return Platform_Analyzer
 ```
+
+And that's it. You can create a Pull Request and suggest your upgrade.
