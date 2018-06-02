@@ -16,7 +16,7 @@ class Platform_Analyzer(Thread):
 		###############################
 		# Init the video informations #
 		###############################
-		self.url = "" # id of a video
+		self.url = ""
 		self.url_channel = "" 
 		self.title = ""
 		self.channel = ""
