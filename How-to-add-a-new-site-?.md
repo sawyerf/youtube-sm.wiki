@@ -1,5 +1,3 @@
-# How to add a new site ?
-
 To add a new site you just need to append a class in the folder analyzer and to return your class in the function return_Analyzer(site).
 
 1. The class :
