@@ -1,6 +1,16 @@
 To add a new site you just need to append a class in the folder analyzer and to return your class in the function return_Analyzer(site).
 
-1. The class :
+1. Fork the Project
+
+2. Clone the project: 
+```
+git clone https://github.com/[name]/youtube_subscription_manager.git 
+```
+3. Create a new branch : 
+```
+git checkout -b name_of_the_platform
+```
+4. Add the class :
 
 *(All the function are required but if you can't or don't want write some function, define the function with the parameters and pass or return None)*
 ``` python
@@ -56,7 +66,8 @@ class Platform_Analyzer(Thread):
 		""" The function wich is call with the option -s
 		This function print the views and the ratio of like of a video"""
 ```
-2. Return you class in the function return_Analyzer() :
+
+5. Return you class in the function return_Analyzer() :
 ```python
 from .youtube import Youtube_Analyzer
 from .platform import Platform_Analyzer # Import your class
@@ -68,4 +79,12 @@ def return_Analyzer(site):
 		return Platform_Analyzer
 ```
 
-And that's it. You can create a Pull Request and suggest your upgrade.
+6. Add, commit and push:
+```
+git add youtube_sm/analyzer/platform.py
+git add youtube_sm/analyzer/imports.py
+git commit -m "Add: [platform]"
+git push origin platform
+```
+
+7. And that's it. You can create a Pull Request and suggest your upgrade.
