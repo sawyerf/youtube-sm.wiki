@@ -1,4 +1,4 @@
-The cache is the folder where your subscriptions, the log and the information for the html page is store. It generate during the first utilisation of the command. If you use the options ` --init ` only the subscriptions file is create and if you use the mode html a log file and the informations of the videos are store in the folder `data/` before the sorting. You can also remove the cache with `--init` or remove the folder cache with the options `-r`.
+The cache is the folder where your subscriptions, the log and the information for the html page is store. It generate during the first utilisation of the command. If you use the options ` --init ` only the subscriptions file is create and if you use the mode html a log file and the informations of the videos are store in the folder `data/` before the sorting. You can also remove the cache with `--init` or remove the data with the options `-r`.
 
 ### Contents
 
