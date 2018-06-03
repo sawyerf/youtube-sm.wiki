@@ -60,6 +60,7 @@ class Platform_Analyzer(Thread):
 ```python
 from .youtube import Youtube_Analyzer
 from .platform import Platform_Analyzer # Import your class
+
 def return_Analyzer(site):
 	if site == '[youtube]':
 		return Youtube_Analyzer
