@@ -1,4 +1,4 @@
-To add a new site you just need to append a class in the folder analyzer and to return your class in the function return_Analyzer(site). For more informations follow this few steps
+To add a new site you just need to append a class in the folder analyzer and to return your class in the function return_Analyzer(site). For more informations follow this few steps :
 
 1. Fork the Project
 
