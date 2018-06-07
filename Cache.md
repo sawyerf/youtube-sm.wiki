@@ -3,16 +3,38 @@ The cache is the folder where your subscriptions, the log and the information fo
 ### Contents
 
 - [Path](#path)
+- [Tree](#Tree)
 - [Data](#data)
 - [Sub.swy](#sub.swy)
 - [Log](#log)
-
 
 
 ## Path
 This folder are create in 
 - Windows: ` C:\Users\<name>\.youtube_sm\. `
 - Linux/MacOS: `/home/<name>/.cache/youtube_sm/.`
+
+## Tree
+```
+.
+├── data
+│   ├── html
+│   │   ├── 0
+│   │   │   └── 20180605
+│   │   │       ├── 195031
+│   │   │       └── 200505
+│   │   ├── 1
+│   │   └── 2
+│   └── json
+│       ├── 0
+│       │   └── 20180605
+│       │       ├── 195031
+│       │       └── 200505
+│       ├── 1
+│       └── 2
+├── log
+└── sub.swy
+```
 
 ## Data
 Data is a folder which is create when you run youtube-sm with the mode html. It serves to store the informations of the html page before the sorting of the videos.
