@@ -14,7 +14,7 @@ git checkout -b name_of_the_platform
 
     *(All the function are required but if you can't or don't want write some function, define the function with the parameters and pass or return None)*
     ``` python
-    class Platform_Analyzer(Thread):
+    class Platform_Analyzer(Thread, Analyzer):
 		SITE='[platform]'
 		URL_MATCH=r'(?:https://|)(?:www\.|)site\.com/(?P<ID>.*)'
     	def __init__(self, url_id='', min_date=0, mode='', method='0', file=None, prog=None):
