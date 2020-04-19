@@ -15,6 +15,8 @@ git checkout -b name_of_the_platform
     *(All the function are required but if you can't or don't want write some function, define the function with the parameters and pass or return None)*
     ``` python
     class Platform_Analyzer(Thread):
+		SITE='[platform]'
+		URL_MATCH=r'(?:https://|)(?:www\.|)site\.com/(?P<ID>.*)'
     	def __init__(self, url_id='', min_date=0, mode='', method='0', file=None, prog=None):
     		###################### 
     		# The basic variable #
@@ -72,11 +74,10 @@ git checkout -b name_of_the_platform
     from .youtube import Youtube_Analyzer
     from .platform import Platform_Analyzer # Import your class
     
-    def return_Analyzer(site):
-    	if site == '[youtube]':
-    		return Youtube_Analyzer
-    	elif site == '[name_of_the_platform]': # And return your class
-    		return Platform_Analyzer
+	analyzer = [
+		Youtube_Analyzer,
+		Platform_Analyzer, # Add Class
+	]
     ```
 6. Add, commit and push:
 ```
